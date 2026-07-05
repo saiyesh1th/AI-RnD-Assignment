@@ -27,22 +27,7 @@ where
 ## Final Parametric Equation
 
 $$
-\left(
-t\cos\left(\frac{\pi}{6}\right)
--
-e^{0.03|t|}
-\sin(0.3t)
-\sin\left(\frac{\pi}{6}\right)
-+
-55,\;
-42
-+
-t\sin\left(\frac{\pi}{6}\right)
-+
-e^{0.03|t|}
-\sin(0.3t)
-\cos\left(\frac{\pi}{6}\right)
-\right)
+\left( t\cos\left(\frac{\pi}{6}\right) - e^{0.03|t|}\sin(0.3t)\sin\left(\frac{\pi}{6}\right) + 55,\; 42 + t\sin\left(\frac{\pi}{6}\right) + e^{0.03|t|}\sin(0.3t)\cos\left(\frac{\pi}{6}\right) \right)
 $$
 
 ## Methodology
